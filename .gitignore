@@ -1,0 +1,11 @@
+# Dependency directories
+gateway/node_modules
+common/node_modules
+
+# env
+gateway/.env
+common/.env
+
+#dist
+gateway/dist
+common/dist
