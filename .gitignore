@@ -1,11 +1,14 @@
 # Dependency directories
 gateway/node_modules
 common/node_modules
+post/node_modules
 
 # env
 gateway/.env
 common/.env
+post/.env
 
 #dist
 gateway/dist
 common/dist
+post/dist

@@ -1,0 +1,1 @@
+1. Every request must pass through the gateway. (Not done)
